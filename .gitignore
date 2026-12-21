@@ -489,3 +489,12 @@ dist/
 .env
 .env.*
 !.env.example
+
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
